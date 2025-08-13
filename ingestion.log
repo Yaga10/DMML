@@ -1,0 +1,87 @@
+2025-08-13 14:53:33,427 - INFO - === ETL Scheduler Started ===
+2025-08-13 14:53:33,427 - INFO - === Running Scheduled ETL ===
+2025-08-13 14:53:33,427 - INFO - Starting CRM data ingestion...
+2025-08-13 14:53:35,939 - ERROR - Error ingesting CRM data: 'Ecommerce Dataset.xlsx' is not present in the dataset files. You can access the other files of the attached dataset at '/kaggle/input/ecommerce-customer-churn-analysis-and-prediction'
+2025-08-13 14:53:35,939 - INFO - Starting Web Logs data ingestion...
+2025-08-13 14:53:35,939 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 14:53:35,940 - ERROR - No web log files found in 'web_logs'.
+2025-08-13 14:53:35,940 - WARNING - No Web Logs data to ingest.
+2025-08-13 14:53:35,940 - INFO - === ETL Run Complete ===
+2025-08-13 14:55:05,118 - INFO - === ETL Scheduler Started ===
+2025-08-13 14:55:05,118 - INFO - === Running Scheduled ETL ===
+2025-08-13 14:55:05,118 - INFO - Starting CRM data ingestion...
+2025-08-13 14:55:10,768 - ERROR - Error ingesting CRM data: 404 Client Error.
+
+Resource not found at URL: https://www.kaggle.com/datasets/ankitverma2010/ecommerce-customer-churn-analysis-and-prediction/versions/1
+The server reported the following issues: Data not found
+Please make sure you specified the correct resource identifiers.
+2025-08-13 14:55:10,768 - INFO - Starting Web Logs data ingestion...
+2025-08-13 14:55:10,768 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 14:55:10,769 - ERROR - No web log files found in 'web_logs'.
+2025-08-13 14:55:10,769 - WARNING - No Web Logs data to ingest.
+2025-08-13 14:55:10,769 - INFO - === ETL Run Complete ===
+2025-08-13 14:59:52,854 - INFO - === ETL Scheduler Started ===
+2025-08-13 14:59:52,854 - INFO - === Running Scheduled ETL ===
+2025-08-13 14:59:52,854 - INFO - Starting CRM data ingestion...
+2025-08-13 15:00:08,953 - INFO - CRM ingestion successful: 5630 records loaded into Snowflake table 'CRM'.
+2025-08-13 15:00:08,954 - INFO - Starting Web Logs data ingestion...
+2025-08-13 15:00:08,954 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 15:00:08,954 - ERROR - No web log files found in 'web_logs'.
+2025-08-13 15:00:08,955 - WARNING - No Web Logs data to ingest.
+2025-08-13 15:00:08,955 - INFO - === ETL Run Complete ===
+2025-08-13 15:02:33,933 - INFO - === ETL Scheduler Started ===
+2025-08-13 15:02:33,933 - INFO - === Running Scheduled ETL ===
+2025-08-13 15:02:33,933 - INFO - Starting CRM data ingestion...
+2025-08-13 15:02:43,337 - INFO - CRM ingestion successful: 5630 records loaded into Snowflake table 'CRM'.
+2025-08-13 15:02:43,338 - INFO - Starting Web Logs data ingestion...
+2025-08-13 15:02:43,338 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 15:02:43,338 - ERROR - No web log files found in 'web_logs'.
+2025-08-13 15:02:43,338 - WARNING - No Web Logs data to ingest.
+2025-08-13 15:02:43,338 - INFO - === ETL Run Complete ===
+2025-08-13 15:06:46,386 - INFO - === ETL Scheduler Started ===
+2025-08-13 15:06:46,387 - INFO - === Running Scheduled ETL ===
+2025-08-13 15:06:46,387 - INFO - Starting CRM data ingestion...
+2025-08-13 15:06:54,810 - INFO - CRM ingestion successful: 5630 records loaded into Snowflake table 'CRM'.
+2025-08-13 15:06:54,810 - INFO - Starting Web Logs data ingestion...
+2025-08-13 15:06:54,810 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 15:06:54,811 - ERROR - No web log files found in 'web_logs'.
+2025-08-13 15:06:54,811 - WARNING - No Web Logs data to ingest.
+2025-08-13 15:06:54,811 - INFO - === ETL Run Complete ===
+2025-08-13 15:23:39,827 - INFO - === ETL Scheduler Started ===
+2025-08-13 15:23:39,827 - INFO - === Running Scheduled ETL ===
+2025-08-13 15:23:39,827 - INFO - Starting CRM data ingestion...
+2025-08-13 15:23:48,871 - INFO - CRM ingestion successful: 5630 records loaded into Snowflake table 'CRM'.
+2025-08-13 15:23:48,871 - INFO - Starting Web Logs data ingestion...
+2025-08-13 15:23:48,872 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 15:23:48,872 - ERROR - No web log files found in 'web_logs'.
+2025-08-13 15:23:48,872 - WARNING - No Web Logs data to ingest.
+2025-08-13 15:23:48,872 - INFO - === ETL Run Complete ===
+2025-08-13 15:26:25,349 - INFO - === ETL Scheduler Started ===
+2025-08-13 15:26:25,349 - INFO - === Running Scheduled ETL ===
+2025-08-13 15:26:25,350 - INFO - Starting CRM data ingestion...
+2025-08-13 15:26:32,793 - INFO - CRM ingestion successful: 5630 records loaded into Snowflake table 'CRM'.
+2025-08-13 15:26:32,794 - INFO - Starting Web Logs data ingestion...
+2025-08-13 15:26:41,832 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 15:26:41,833 - ERROR - No web log files found in 'web_logs'.
+2025-08-13 15:26:41,833 - WARNING - No Web Logs data to ingest.
+2025-08-13 15:26:41,833 - INFO - === ETL Run Complete ===
+2025-08-13 15:27:21,620 - INFO - === ETL Scheduler Started ===
+2025-08-13 15:27:21,621 - INFO - === Running Scheduled ETL ===
+2025-08-13 15:27:21,621 - INFO - Starting CRM data ingestion...
+2025-08-13 15:27:28,543 - INFO - CRM ingestion successful: 5630 records loaded into Snowflake table 'CRM'.
+2025-08-13 15:27:28,543 - INFO - Starting Web Logs data ingestion...
+2025-08-13 15:28:56,692 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 15:28:56,692 - ERROR - No web log files found in '/DMML/web_logs'.
+2025-08-13 15:28:56,692 - WARNING - No Web Logs data to ingest.
+2025-08-13 15:28:56,692 - INFO - === ETL Run Complete ===
+2025-08-13 15:31:39,371 - INFO - === ETL Scheduler Started ===
+2025-08-13 15:31:39,371 - INFO - === Running Scheduled ETL ===
+2025-08-13 15:31:39,371 - INFO - Starting CRM data ingestion...
+2025-08-13 15:31:47,553 - INFO - CRM ingestion successful: 5630 records loaded into Snowflake table 'CRM'.
+2025-08-13 15:31:47,554 - INFO - Starting Web Logs data ingestion...
+2025-08-13 15:31:51,942 - INFO - Initiating data acquisition from Web Logs source. Mode: latest
+2025-08-13 15:31:51,943 - INFO - Selected files for ingestion: ['/DMML/web_logs/Web_log_20250813_153128.csv']
+2025-08-13 15:31:51,950 - INFO - Removed duplicates. Final row count: 100
+2025-08-13 15:31:51,950 - INFO - Acquisition successful. Ingested 100 records from Web Logs.
+2025-08-13 15:31:57,078 - INFO - Web Logs ingestion successful: 100 records loaded into Snowflake table 'WEB_LOGS'.
+2025-08-13 15:31:57,078 - INFO - === ETL Run Complete ===
